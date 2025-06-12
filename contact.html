@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ChronoCore Consultingへのお問い合わせ。無料相談受付中">
+    <title>お問い合わせ | ChronoCore Consulting</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">
+                        <img src="images/9d71016d-f909-4ca7-94f8-3a24fe39b7ed.png" alt="ChronoCore Consulting">
+                        <span class="logo-text">ChronoCore Consulting</span>
+                    </a>
+                    <button class="mobile-menu-toggle" aria-label="メニューを開く">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="services.html" class="nav-link">事業内容</a></li>
+                        <li><a href="about.html" class="nav-link">会社概要</a></li>
+                        <li><a href="news.html" class="nav-link">お知らせ</a></li>
+                        <li><a href="contact.html" class="nav-link cta-button active">お問い合わせ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ページヘッダー -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">お問い合わせ</h1>
+        </div>
+    </section>
+
+    <!-- お問い合わせコンテンツ -->
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- お問い合わせフォーム -->
+                <div class="contact-form-section">
+                    <h2>お問い合わせフォーム</h2>
+                    <p class="form-intro">下記フォームに必要事項をご入力の上、送信してください。<br>担当者より2営業日以内にご連絡させていただきます。</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="company">会社名 <span class="required">*</span></label>
+                            <input type="text" id="company" name="company" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="lastName">お名前（姓） <span class="required">*</span></label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="firstName">お名前（名） <span class="required">*</span></label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">メールアドレス <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">電話番号</label>
+                            <input type="tel" id="phone" name="phone" placeholder="03-1234-5678">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">ご興味のある事業内容 <span class="required">*</span></label>
+                            <select id="service" name="service" required>
+                                <option value="">選択してください</option>
+                                <option value="data-analytics">Data Analytics Infrastructure</option>
+                                <option value="web-marketing">Web Marketing</option>
+                                <option value="seo-optimization">SEO Optimization</option>
+                                <option value="all">すべての事業内容</option>
+                                <option value="other">その他</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">ご予算</label>
+                            <select id="budget" name="budget">
+                                <option value="">選択してください</option>
+                                <option value="under-50">50万円未満</option>
+                                <option value="50-100">50万円〜100万円</option>
+                                <option value="100-300">100万円〜300万円</option>
+                                <option value="300-500">300万円〜500万円</option>
+                                <option value="over-500">500万円以上</option>
+                                <option value="undecided">未定</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">お問い合わせ内容 <span class="required">*</span></label>
+                            <textarea id="message" name="message" rows="6" required placeholder="ご相談内容、課題、ご要望などをご記入ください"></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" name="privacy" required>
+                                <span><a href="#" target="_blank">プライバシーポリシー</a>に同意する <span class="required">*</span></span>
+                            </label>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary btn-large">送信する</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- お問い合わせ情報 -->
+                <div class="contact-info-section">
+                    <div class="contact-info-box">
+                        <h3>お電話でのお問い合わせ</h3>
+                        <p class="phone-number">03-1234-5678</p>
+                        <p class="business-hours">受付時間：平日 9:00〜18:00</p>
+                    </div>
+                    
+                    <div class="contact-info-box">
+                        <h3>メールでのお問い合わせ</h3>
+                        <p class="email-address">info@datainsight-partners.jp</p>
+                        <p class="response-time">2営業日以内にご返信いたします</p>
+                    </div>
+                    
+                    <div class="contact-info-box">
+                        <h3>アクセス</h3>
+                        <address>
+                            〒100-0005<br>
+                            東京都千代田区丸の内1-8-3<br>
+                            丸の内トラストタワー本館20階
+                        </address>
+                        <p class="access-info">
+                            <strong>最寄駅：</strong><br>
+                            JR「東京駅」丸の内北口 徒歩3分<br>
+                            東京メトロ「大手町駅」B7出口 直結
+                        </p>
+                    </div>
+                    
+                    <div class="contact-info-box">
+                        <h3>よくあるご相談内容</h3>
+                        <ul class="common-inquiries">
+                            <li>ビジネスプロセスの効率化を図りたい</li>
+                            <li>デジタル化を進めたいが、何から始めればいいかわからない</li>
+                            <li>事業成長のための戦略を立てたい</li>
+                            <li>組織の生産性を向上させたい</li>
+                            <li>競合他社との差別化を図りたい</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせの流れ -->
+    <section class="contact-flow">
+        <div class="container">
+            <h2 class="section-title">お問い合わせから契約までの流れ</h2>
+            <div class="flow-steps">
+                <div class="flow-step">
+                    <div class="step-number">01</div>
+                    <h3>お問い合わせ</h3>
+                    <p>フォームまたはお電話でお問い合わせください</p>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="step-number">02</div>
+                    <h3>ヒアリング</h3>
+                    <p>課題や目標を詳しくお聞きします</p>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="step-number">03</div>
+                    <h3>ご提案</h3>
+                    <p>最適なソリューションをご提案します</p>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="step-number">04</div>
+                    <h3>ご契約</h3>
+                    <p>ご納得いただければ契約・プロジェクト開始</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/9d71016d-f909-4ca7-94f8-3a24fe39b7ed.png" alt="ChronoCore Consulting">
+                        <span class="footer-logo-text">ChronoCore Consulting</span>
+                    </a>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle"><a href="services.html">事業内容</a></h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#data-analytics">Data Analytics Infrastructure</a></li>
+                        <li><a href="services.html#web-marketing">Web Marketing</a></li>
+                        <li><a href="services.html#seo-optimization">SEO Optimization</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle"><a href="about.html">会社情報</a></h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">会社概要</a></li>
+                        <li><a href="contact.html">お問い合わせ</a></li>
+                        <li><a href="#">プライバシーポリシー</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle"><a href="contact.html">お問い合わせ</a></h4>
+                    <p class="footer-contact">
+                        <strong>Email:</strong> info@chronocore-consulting.com<br>
+                        <strong>Tel:</strong> 03-6234-5678<br>
+                        <strong>営業時間:</strong> 平日 9:00-18:00
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ChronoCore Consulting. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
