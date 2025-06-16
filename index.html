@@ -3,15 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ビジネス効率化・デジタル変革・戦略コンサルティングのプロフェッショナル">
+    <meta name="description" content="ビジネス効率化・デジタル変革・戦略コンサルティングのプロフェッショナル。データ分析基盤構築、Webマーケティング、SEO最適化で企業の成長を支援します。">
     <meta name="keywords" content="ビジネスコンサルティング,デジタル変革,業務効率化,戦略立案,企業成長">
     <title>ChronoCore Consulting | ビジネス効率化・デジタル変革・戦略コンサルティング</title>
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://chronocore-consulting.com/">
+    <meta property="og:title" content="ChronoCore Consulting | ビジネス効率化・デジタル変革・戦略コンサルティング">
+    <meta property="og:description" content="ビジネス効率化・デジタル変革・戦略コンサルティングのプロフェッショナル。データ分析基盤構築、Webマーケティング、SEO最適化で企業の成長を支援します。">
+    <meta property="og:image" content="https://chronocore-consulting.com/images/9d71016d-f909-4ca7-94f8-3a24fe39b7ed.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://chronocore-consulting.com/">
+    <meta property="twitter:title" content="ChronoCore Consulting | ビジネス効率化・デジタル変革・戦略コンサルティング">
+    <meta property="twitter:description" content="ビジネス効率化・デジタル変革・戦略コンサルティングのプロフェッショナル。データ分析基盤構築、Webマーケティング、SEO最適化で企業の成長を支援します。">
+    <meta property="twitter:image" content="https://chronocore-consulting.com/images/9d71016d-f909-4ca7-94f8-3a24fe39b7ed.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://chronocore-consulting.com/">
+    
     <link rel="stylesheet" href="css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500&family=Source+Sans+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "ChronoCore Consulting",
+        "alternateName": "ChronoCore",
+        "url": "https://chronocore-consulting.com/",
+        "description": "ビジネス効率化・デジタル変革・戦略コンサルティングのプロフェッショナル",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://chronocore-consulting.com/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "ChronoCore Consulting",
+        "url": "https://chronocore-consulting.com/",
+        "logo": "https://chronocore-consulting.com/images/9d71016d-f909-4ca7-94f8-3a24fe39b7ed.png",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+81-3-6234-5678",
+            "contactType": "customer service",
+            "areaServed": "JP",
+            "availableLanguage": "Japanese"
+        },
+        "sameAs": []
+    }
+    </script>
 </head>
 <body>
     <!-- ヘッダー -->
@@ -20,7 +73,7 @@
             <div class="container">
                 <div class="nav-wrapper">
                     <a href="index.html" class="logo">
-                        <img src="images/9d71016d-f909-4ca7-94f8-3a24fe39b7ed.png" alt="ChronoCore Consulting">
+                        <img src="images/9d71016d-f909-4ca7-94f8-3a24fe39b7ed.png" alt="ChronoCore Consulting" decoding="async">
                         <span class="logo-text">ChronoCore Consulting</span>
                     </a>
                     <button class="mobile-menu-toggle" aria-label="メニューを開く">
@@ -39,6 +92,7 @@
         </nav>
     </header>
 
+    <main>
     <!-- ヒーローセクション -->
     <section class="hero">
         <div class="container">
@@ -55,51 +109,50 @@
     </section>
 
     <!-- 事業内容紹介セクション -->
-    <section class="services-overview">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Core Services</h2>
-                <p class="section-subtitle">戦略的アプローチで持続可能な成長を実現します</p>
+    <!-- サービス概要 - 縦型セクション構成 -->
+    <div class="services-wrapper">
+        <section class="service-section" data-service="01">
+            <div class="container">
+                <span class="service-number">01</span>
+                <h2 class="service-title">Data Analytics Infrastructure</h2>
+                <p class="service-description">データ活用を加速する堅牢な基盤を構築し、意思決定を高度化します</p>
+                <div class="service-features-inline">
+                    <span class="feature-item">データ収集・統合アーキテクチャ設計</span>
+                    <span class="feature-item">データウェアハウス／レイクハウス構築</span>
+                    <span class="feature-item">BIダッシュボード・レポーティング開発</span>
+                </div>
+                <a href="services.html#data-analytics" class="service-link">詳しく見る <span class="arrow">→</span></a>
             </div>
-            <div class="section-content">
-                <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-number">01</div>
-                    <h3 class="service-title">Data Analytics Infrastructure</h3>
-                    <p class="service-description">データ活用を加速する堅牢な基盤を構築し、意思決定を高度化します</p>
-                    <ul class="service-features">
-                        <li>データ収集・統合アーキテクチャ設計</li>
-                        <li>データウェアハウス／レイクハウス構築</li>
-                        <li>BIダッシュボード・レポーティング開発</li>
-                    </ul>
-                    <a href="services.html#data-analytics" class="service-link">詳しく見る</a>
+        </section>
+        
+        <section class="service-section" data-service="02">
+            <div class="container">
+                <span class="service-number">02</span>
+                <h2 class="service-title">Web Marketing</h2>
+                <p class="service-description">デジタルチャネルを最大限に活用し、顧客エンゲージメントと売上を拡大します</p>
+                <div class="service-features-inline">
+                    <span class="feature-item">コンテンツ＆SNSマーケティング戦略立案</span>
+                    <span class="feature-item">広告キャンペーン設計・運用最適化</span>
+                    <span class="feature-item">カスタマージャーニー分析・自動化</span>
                 </div>
-                <div class="service-card">
-                    <div class="service-number">02</div>
-                    <h3 class="service-title">Web Marketing</h3>
-                    <p class="service-description">デジタルチャネルを最大限に活用し、顧客エンゲージメントと売上を拡大します</p>
-                    <ul class="service-features">
-                        <li>コンテンツ＆SNSマーケティング戦略立案</li>
-                        <li>広告キャンペーン設計・運用最適化</li>
-                        <li>カスタマージャーニー分析・自動化</li>
-                    </ul>
-                    <a href="services.html#web-marketing" class="service-link">詳しく見る</a>
-                </div>
-                <div class="service-card">
-                    <div class="service-number">03</div>
-                    <h3 class="service-title">SEO Optimization</h3>
-                    <p class="service-description">検索エンジン最適化でオンラインでの発見性を高め、集客を強化します</p>
-                    <ul class="service-features">
-                        <li>キーワード分析・サイト構造最適化</li>
-                        <li>テクニカルSEO改善（速度・モバイル対応など）</li>
-                        <li>コンテンツSEOとE-E-A-T強化</li>
-                    </ul>
-                    <a href="services.html#seo-optimization" class="service-link">詳しく見る</a>
-                </div>
-                </div>
+                <a href="services.html#web-marketing" class="service-link">詳しく見る <span class="arrow">→</span></a>
             </div>
-        </div>
-    </section>
+        </section>
+        
+        <section class="service-section" data-service="03">
+            <div class="container">
+                <span class="service-number">03</span>
+                <h2 class="service-title">SEO Optimization</h2>
+                <p class="service-description">検索エンジン最適化でオンラインでの発見性を高め、集客を強化します</p>
+                <div class="service-features-inline">
+                    <span class="feature-item">キーワード分析・サイト構造最適化</span>
+                    <span class="feature-item">テクニカルSEO改善（速度・モバイル対応など）</span>
+                    <span class="feature-item">コンテンツSEOとE-E-A-T強化</span>
+                </div>
+                <a href="services.html#seo-optimization" class="service-link">詳しく見る <span class="arrow">→</span></a>
+            </div>
+        </section>
+    </div>
 
 
     <!-- CTA セクション -->
@@ -116,6 +169,7 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- フッター -->
     <footer class="footer">
@@ -123,7 +177,7 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <a href="index.html" class="footer-logo">
-                        <img src="images/9d71016d-f909-4ca7-94f8-3a24fe39b7ed.png" alt="ChronoCore Consulting">
+                        <img src="images/9d71016d-f909-4ca7-94f8-3a24fe39b7ed.png" alt="ChronoCore Consulting" decoding="async">
                         <span class="footer-logo-text">ChronoCore Consulting</span>
                     </a>
                 </div>
