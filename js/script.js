@@ -24,6 +24,24 @@ document.addEventListener('DOMContentLoaded', function() {
         observer.observe(el);
     });
     
+    // サービスセクションのスクロールアニメーション
+    const serviceObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                serviceObserver.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    });
+    
+    const serviceSections = document.querySelectorAll('.service-section');
+    serviceSections.forEach(section => {
+        serviceObserver.observe(section);
+    });
+    
     // セクション境界アニメーション
     const sectionObserver = new IntersectionObserver(function(entries) {
         entries.forEach(entry => {
